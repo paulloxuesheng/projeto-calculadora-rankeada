@@ -6,7 +6,7 @@ function calcularNivel (vitorias, derrotas) {
     let nivel;
 
     //Determina o nível baseado na quantidade de vitórias
-    if (vitorias < 10) {
+    if (vitorias <= 10) {
         nivel = "Ferro";
     } else if (vitorias >= 11 && vitorias <= 20) {
         nivel = "Bronze";
@@ -24,15 +24,13 @@ function calcularNivel (vitorias, derrotas) {
 
     //Retorna o saldo e o nível
     return { saldo: saldoVitorias, nivel: nivel };
+
 }
-
-
-
 
 
 // Array de jogadores (lista de dados)
 const jogadores = [
-    { nome: "joão", vitorias: 5, derrotas: 2 },
+    { nome: "João", vitorias: 5, derrotas: 2 },
     { nome: "Maria", vitorias: 15, derrotas: 5 },
     { nome: "Pedro", vitorias: 30, derrotas: 10 },
     { nome: "Ana", vitorias: 65, derrotas: 20 },
@@ -57,4 +55,3 @@ for (let i = 0; i < jogadores.length; i ++) {
     console.log(`Saldo: ${resultado.saldo} | Nível: ${resultado.nivel}`);
     console.log("------------------------");
 }
-
